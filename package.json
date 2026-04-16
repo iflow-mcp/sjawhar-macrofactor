@@ -1,5 +1,5 @@
 {
-  "name": "@sjawhar/macrofactor-mcp",
+  "name": "@iflow-mcp/sjawhar-macrofactor",
   "version": "0.0.1",
   "type": "module",
   "engines": {
@@ -14,7 +14,7 @@
     "data/exercises.json"
   ],
   "bin": {
-    "macrofactor-mcp": "./dist/mcp/stdio.js"
+    "iflow-mcp_sjawhar-macrofactor": "./dist/mcp/stdio.js"
   },
   "publishConfig": {
     "access": "public",
